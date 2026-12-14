@@ -26,8 +26,8 @@
 // Each entry is [url, content hash]; the hash becomes the cache key, so a
 // changed file is always a cache miss and can never be served stale.
 const PRECACHE = [
-  ['./', 'b2330e288c'],
-  ['./index.html', 'b2330e288c'],
+  ['./', 'fa78ae0408'],
+  ['./index.html', 'fa78ae0408'],
   ['./manifest.webmanifest', '629cdd3b3d'],
   ['./styles/app.css', '9a29f31007'],
   ['./src/chart.js', '76ae482414'],
