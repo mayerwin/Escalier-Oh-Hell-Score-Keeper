@@ -42,7 +42,7 @@ Dans la vraie vie autour d'une table de cartes :
 
 **L'Escalier a été pensé pour la table réelle :**
 - 📶 **100% hors-ligne (PWA)** : fonctionne sans réseau, préchargé dans le navigateur.
-- 🔒 **Confidentialité totale** : zéro serveur, zéro compte, zéro cookie, stockage local instantané.
+- 🔒 **Confidentialité totale** : zéro serveur, zéro compte, stockage local instantané.
 - 🔗 **Partage instantané** : toute la partie (joueurs, historique manche par manche, barème) est compressée dans un lien URL compact de ~400 caractères.
 
 ---

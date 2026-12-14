@@ -34,7 +34,7 @@
 
 Feito especialmente para a mesa real de jogo:
 - 📶 **100% Offline (PWA)**: Funciona sem ligação à rede.
-- 🔒 **Privacidade Total**: Sem servidores, sem contas, sem cookies.
+- 🔒 **Privacidade Total**: Sem servidores, sem contas.
 - 🔗 **Partilha Instantânea**: Todo o jogo num link de URL compacto (~400 caracteres).
 
 ---

@@ -34,7 +34,7 @@
 
 Pensato appositamente per il tavolo di gioco reale:
 - 📶 **100% Offline (PWA)**: Nessuna connessione necessaria.
-- 🔒 **Privacy Totale**: Nessun server, nessun account, nessun cookie.
+- 🔒 **Privacy Totale**: Nessun server, nessun account.
 - 🔗 **Condivisione Istantanea**: Tutta la partita in un unico link URL (~400 caratteri).
 
 ---

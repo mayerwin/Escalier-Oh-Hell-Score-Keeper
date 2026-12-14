@@ -42,7 +42,7 @@ Am echten Spieltisch:
 
 **L'Escalier wurde für den echten Spieltisch gebaut:**
 - 📶 **100% Offline-fähig (PWA)**: Läuft ohne Internetverbindung, vollständig zwischengespeichert.
-- 🔒 **Volle Privatsphäre**: Kein Server, kein Konto, keine Cookies, synchrone lokale Speicherung.
+- 🔒 **Volle Privatsphäre**: Kein Server, kein Konto, synchrone lokale Speicherung.
 - 🔗 **Teilen ohne Server**: Das gesamte Spiel (Spieler, Treppe, alle Ansagen & Stiche) wird in einen kompakten URL-Link (~400 Zeichen) gepackt.
 
 ---

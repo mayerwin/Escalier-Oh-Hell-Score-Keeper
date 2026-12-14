@@ -42,7 +42,7 @@ In real life:
 
 **L'Escalier was built for the card table:**
 - 📶 **100% Offline-First (PWA)**: Works completely without a network connection, fully precached.
-- 🔒 **Complete Privacy**: Zero backend, zero accounts, zero cookies, instant synchronous local storage.
+- 🔒 **Complete Privacy**: Zero backend, zero accounts, instant synchronous local storage.
 - 🔗 **Zero-Server Sharing**: An entire finished game (players, staircase, all bids & tricks, scoring rules) compresses into a single compact URL fragment (~400 characters).
 
 ---

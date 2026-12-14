@@ -40,7 +40,7 @@ La mayoría de los anotadores asumen un juego estático. En una mesa real:
 
 **L'Escalier fue diseñado para la mesa real:**
 - 📶 **100% Offline (PWA)**: Funciona sin internet.
-- 🔒 **Privacidad Total**: Sin servidores, sin cuentas, sin cookies.
+- 🔒 **Privacidad Total**: Sin servidores, sin cuentas.
 - 🔗 **Compartir sin Servidor**: Toda la partida cabe en un enlace compacto de URL (~400 caracteres).
 
 ---
